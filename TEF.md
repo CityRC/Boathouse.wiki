@@ -18,3 +18,5 @@ The **Temporary Erg Facility (TEF)** is in a member's garage in Lovers Walk, Cam
 * The garage main door can be unlocked by moving the snib on the locking mechanism in the centre of the door, to the left. The door can then be opened by turning the black plastic dial.
 
 ![How to find the TEF](https://rawgit.com/CityRC/Boathouse/master/resources/images/TEFLocation.png)
+
+![The entrance to the TEF](https://rawgit.com/CityRC/Boathouse/master/resources/images/TEFEntrance.jpg)
